@@ -1,0 +1,134 @@
+[
+ {
+  "seed": 0,
+  "test_acc": 0.8220000267028809,
+  "untrained_hidden_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.4117918014526367,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9999879002571106,
+   "min_entropy_ratio_over_nodes": 0.9997724890708923,
+   "mean_max_alpha": 0.27685970067977905,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.27524805068969727
+  },
+  "untrained_output_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.411806344985962,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9999989867210388,
+   "min_entropy_ratio_over_nodes": 0.999869704246521,
+   "mean_max_alpha": 0.2756979763507843,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.2753841280937195
+  },
+  "trained_hidden_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.411380410194397,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9996934533119202,
+   "min_entropy_ratio_over_nodes": 0.9926228523254395,
+   "mean_max_alpha": 0.2819770276546478,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.2752552628517151
+  },
+  "trained_output_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.4077554941177368,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9971332550048828,
+   "min_entropy_ratio_over_nodes": 0.9000807404518127,
+   "mean_max_alpha": 0.29683470726013184,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.27529653906822205
+  }
+ },
+ {
+  "seed": 1,
+  "test_acc": 0.8309999704360962,
+  "untrained_hidden_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.4117928743362427,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9999886155128479,
+   "min_entropy_ratio_over_nodes": 0.9997609853744507,
+   "mean_max_alpha": 0.2767738699913025,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.27529144287109375
+  },
+  "untrained_output_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.4118014574050903,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9999952912330627,
+   "min_entropy_ratio_over_nodes": 0.9998082518577576,
+   "mean_max_alpha": 0.2762012183666229,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.27521541714668274
+  },
+  "trained_hidden_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.409022331237793,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9980324506759644,
+   "min_entropy_ratio_over_nodes": 0.915739119052887,
+   "mean_max_alpha": 0.29199254512786865,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.2750725746154785
+  },
+  "trained_output_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.411148190498352,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9995377659797668,
+   "min_entropy_ratio_over_nodes": 0.9848030209541321,
+   "mean_max_alpha": 0.2832415997982025,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.27619606256484985
+  }
+ },
+ {
+  "seed": 2,
+  "test_acc": 0.8240000009536743,
+  "untrained_hidden_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.4117945432662964,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.999989926815033,
+   "min_entropy_ratio_over_nodes": 0.9998490214347839,
+   "mean_max_alpha": 0.27669212222099304,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.2753351032733917
+  },
+  "untrained_output_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.4117927551269531,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9999886155128479,
+   "min_entropy_ratio_over_nodes": 0.9997228384017944,
+   "mean_max_alpha": 0.2766697406768799,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.27556702494621277
+  },
+  "trained_hidden_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.4100117683410645,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9987218976020813,
+   "min_entropy_ratio_over_nodes": 0.9474716186523438,
+   "mean_max_alpha": 0.2886806130409241,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.27508053183555603
+  },
+  "trained_output_layer": {
+   "nodes_with_degree_ge_2": 2708,
+   "mean_entropy": 1.411500334739685,
+   "mean_uniform_entropy": 1.411807894706726,
+   "mean_entropy_ratio": 0.9997872114181519,
+   "min_entropy_ratio_over_nodes": 0.9913730025291443,
+   "mean_max_alpha": 0.2801147997379303,
+   "mean_uniform_alpha": 0.2753171920776367,
+   "mean_self_loop_alpha": 0.27574458718299866
+  }
+ }
+]

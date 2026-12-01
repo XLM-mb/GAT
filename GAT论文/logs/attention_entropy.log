@@ -1,0 +1,12 @@
+seed=0 test_acc=0.8220 untrained_hidden_layer   H/ln(d)=1.0000 max_alpha=0.2769 (uniform 0.2753) self_alpha=0.2752
+seed=0 test_acc=0.8220 trained_hidden_layer     H/ln(d)=0.9997 max_alpha=0.2820 (uniform 0.2753) self_alpha=0.2753
+seed=0 test_acc=0.8220 trained_output_layer     H/ln(d)=0.9971 max_alpha=0.2968 (uniform 0.2753) self_alpha=0.2753
+seed=1 test_acc=0.8310 untrained_hidden_layer   H/ln(d)=1.0000 max_alpha=0.2768 (uniform 0.2753) self_alpha=0.2753
+seed=1 test_acc=0.8310 trained_hidden_layer     H/ln(d)=0.9980 max_alpha=0.2920 (uniform 0.2753) self_alpha=0.2751
+seed=1 test_acc=0.8310 trained_output_layer     H/ln(d)=0.9995 max_alpha=0.2832 (uniform 0.2753) self_alpha=0.2762
+seed=2 test_acc=0.8240 untrained_hidden_layer   H/ln(d)=1.0000 max_alpha=0.2767 (uniform 0.2753) self_alpha=0.2753
+seed=2 test_acc=0.8240 trained_hidden_layer     H/ln(d)=0.9987 max_alpha=0.2887 (uniform 0.2753) self_alpha=0.2751
+seed=2 test_acc=0.8240 trained_output_layer     H/ln(d)=0.9998 max_alpha=0.2801 (uniform 0.2753) self_alpha=0.2757
+# untrained_hidden_layer: 平均 H/ln(d) = 1.0000 （3 个种子）
+# trained_hidden_layer: 平均 H/ln(d) = 0.9988 （3 个种子）
+# trained_output_layer: 平均 H/ln(d) = 0.9988 （3 个种子）
